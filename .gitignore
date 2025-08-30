@@ -1,0 +1,112 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# Data files (large datasets)
+data/asl_alphabet_train/
+data/asl_alphabet_test/
+data/*.zip
+data/*.tar.gz
+data/*.csv
+data/*.npy
+*.npy
+
+# Model files (large)
+models/*.pth
+models/*.pt
+models/*.pkl
+models/*.joblib
+models/*.h5
+
+# Logs and outputs
+logs/
+outputs/
+runs/
+wandb/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Kaggle
+.kaggle/
+
+# Images and media (if too large)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.webp
+
+# Plots and visualizations
+plots/
+figures/
+*.pdf
+*.svg
+
+# Checkpoints and experiments
+checkpoints/
+experiments/
+results/
+
+# Cache
+.cache/
+*.cache
